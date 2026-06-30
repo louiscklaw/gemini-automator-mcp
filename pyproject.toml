@@ -1,0 +1,7 @@
+[project]
+name = "my-hello"
+version = "0.1.0"
+dependencies = []
+
+[project.scripts]
+hello-cmd = "my_hello.cli:main"
